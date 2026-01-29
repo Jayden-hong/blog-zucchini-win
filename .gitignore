@@ -1,0 +1,21 @@
+# Hexo
+blog/public/
+blog/.deploy_git/
+blog/node_modules/
+blog/db.json
+blog/*.log
+
+# Logs
+logs/*.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
